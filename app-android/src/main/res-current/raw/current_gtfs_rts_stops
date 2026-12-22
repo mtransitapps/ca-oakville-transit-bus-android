@@ -472,7 +472,7 @@
 2620,'2620','Bridge Rd + Vyner Cr',43.41070,-79.71810,0,55386
 2622,'2622','Bronte Rd + Wyecroft Rd',43.40666,-79.73603,0,1510341
 2623,'2623','Lakeshore Rd W + Windsor Gt',43.40272,-79.70143,0,1509440
-2624,'2624','Lakeshore Rd W + Windsor Gt',43.40290,-79.70140,0,53555
+2624,'2624','Lakeshore Rd W + Windsor Gt',43.40293,-79.70145,0,53555
 2625,'2625','3rd Line + Lakeshore Rd W',43.40498,-79.69883,0,1509571
 2626,'2626','Rebecca St + Surrey Dr',43.40752,-79.70942,0,49840
 2627,'2627','Rebecca St + Sable St',43.40780,-79.70940,0,1787
@@ -499,9 +499,9 @@
 2648,'2648','Bridge Rd + Lees Lane',43.42574,-79.70210,0,54523
 2649,'2649','Bridge Rd + Maplehurst Ave',43.42820,-79.69810,0,50803
 2650,'2650','Bridge Rd + Maplehurst Ave',43.42802,-79.69814,0,1508669
-2651,'2651','Rebecca St + Sherin Dr',43.41450,-79.70210,0,49750
+2651,'2651','Rebecca St + Sherin Dr',43.41453,-79.70215,0,49750
 2652,'2652','Rebecca St + Sedgewick Cr',43.41476,-79.70154,0,1508634
-2653,'2653','Rebecca St + Warminster Dr',43.41770,-79.69860,0,50828
+2653,'2653','Rebecca St + Warminster Dr',43.41772,-79.69863,0,50828
 2654,'2654','Rebecca St + Woodside Dr',43.41740,-79.69870,0,49719
 2656,'2656','TA Blakelock',43.42009,-79.69570,0,52478
 2657,'2657','Rebecca St + Lees Lane',43.42157,-79.69447,0,1576
@@ -509,14 +509,14 @@
 2659,'2659','Rebecca St + Maplehurst Ave',43.42350,-79.69240,0,1508578
 2660,'2660','Rebecca St + Maplehurst Ave',43.42370,-79.69180,0,51665
 2661,'2661','Rebecca St + Patricia Dr',43.42700,-79.69050,0,1507711
-2662,'2662','Rebecca St + Patricia Dr',43.42720,-79.69030,0,55633
-2663,'2663','Rebecca St + Burton Rd',43.42940,-79.69010,0,54640
+2662,'2662','Rebecca St + Patricia Dr',43.42720,-79.69023,0,55633
+2663,'2663','Rebecca St + Burton Rd',43.42942,-79.69019,0,54640
 2664,'2664','Rebecca St + Suffolk Ave',43.43030,-79.68920,0,50642
-2665,'2665','Rebecca St + Southview Rd (YMCA)',43.43218,-79.68727,0,56473
-2666,'2666','Rebecca St + Southview Rd (YMCA)',43.43222,-79.68696,0,48722
+2665,'2665','Rebecca St + Southview Rd (YMCA)',43.43221,-79.68733,0,56473
+2666,'2666','Rebecca St + Southview Rd (YMCA)',43.43220,-79.68693,0,48722
 2667,'2667','Rebecca St + Morden Rd',43.43357,-79.68565,0,50644
 2668,'2668','Rebecca St + Morden Rd',43.43440,-79.68430,0,54615
-2669,'2669','Rebecca St + Weybourne Rd',43.43530,-79.68350,0,51605
+2669,'2669','Rebecca St + Weybourne Rd',43.43532,-79.68354,0,51605
 2670,'2670','Rebecca St + Dorval Dr',43.43654,-79.68149,0,1631
 2672,'2672','Mary St + Dorval Dr',43.43930,-79.68570,0,49804
 2673,'2673','Mary St + Margaret Dr',43.43983,-79.68520,0,54392
@@ -561,7 +561,7 @@
 2714,'2714','Bridge Rd + Valley Dr',43.42080,-79.70680,0,52594
 2715,'2715','Bridge Rd + Sherin Dr',43.41860,-79.70910,0,53560
 2716,'2716','Bridge Rd + Valley Dr',43.42050,-79.70690,0,1666
-2717,'2717','Wyecroft Rd + S Service Rd W',43.40764,-79.73509,0,1507549
+2717,'2717','Wyecroft Rd + S Service Rd W',43.40770,-79.73507,0,1507549
 2718,'2718','North Rdg Trl + Felhaber Cr',43.49361,-79.70832,0,54644
 2719,'2719','Speers Rd + Dorval Dr',43.44100,-79.69270,0,1509501
 2720,'2720','Speers Rd + Dorval Dr',43.44193,-79.69223,0,52629
@@ -660,7 +660,7 @@
 2860,'2860','Burloak Dr + Adele Rd',43.38463,-79.74179,0,54487
 2861,'2861','Burloak Dr + Fothergill Blvd',43.38290,-79.73990,0,54642
 2862,'2862','Great Lks Blvd + Nautical Blvd',43.38098,-79.72588,0,48758
-2864,'2864','Bronte Rd N Of Wyecroft Rd',43.40774,-79.73809,0,1509411
+2864,'2864','Bronte Rd N Of Wyecroft Rd',43.40774,-79.73812,0,1509411
 2865,'2865','Wynten Way + Gable Dr',43.49420,-79.66040,0,51573
 2866,'2866','Upper Middle Rd E + Oakmead Blvd',43.47050,-79.70698,0,50773
 2868,'2868','Rebecca St + 3rd Line',43.41080,-79.70620,0,1509350
@@ -798,7 +798,7 @@
 3026,'3026','Merchants Gate + 3rd Line',43.43410,-79.73930,0,56567
 3027,'3027','Merchants Gate + 3rd Line',43.43420,-79.73880,0,49654
 3028,'3028','Colonel William Pkwy + Stockbridge Ave',43.42410,-79.77480,0,52538
-3030,'3030','Dundas St West + Bronte Rd',43.43500,-79.77740,0,49620
+3030,'3030','Dundas St West + Bronte Rd',43.43418,-79.77831,0,49620
 3031,'3031','Dundas St W + Postmaster Dr',43.44340,-79.76867,0,1508508
 3032,'3032','Dundas St W + Postmaster Dr',43.44387,-79.76756,0,53523
 3033,'3033','Dundas St West + 3rd Line',43.45007,-79.76144,0,52664
@@ -846,7 +846,7 @@
 3076,'3076','Wyecroft Rd + Westgate Rd',43.41480,-79.72910,0,56476
 3077,'3077','Wyecroft Rd + Pacific Rd',43.41165,-79.73262,0,1508547
 3078,'3078','Wyecroft Rd + Pacific Rd',43.41182,-79.73217,0,52507
-3079,'3079','Wyecroft Rd + S Service Rd',43.40782,-79.73520,0,50765
+3079,'3079','Wyecroft Rd + S Service Rd',43.40775,-79.73534,0,50765
 3080,'3080','Wyecroft Rd + Bronte Rd',43.40690,-79.73620,0,48689
 3081,'3081','Westoak Trails Blvd E Of Bronte Rd',43.42880,-79.76510,0,48820
 3082,'3082','Westoak Trails Blvd + Grand Oak Trl',43.43003,-79.76201,0,1507547
@@ -925,7 +925,7 @@
 3180,'3180','1169 Dorval Dr',43.45022,-79.70628,0,1512388
 3181,'3181','1180 Dorval Dr',43.45004,-79.70669,0,1512389
 3182,'3182','Dorval Dr + N Service Rd W',43.44931,-79.70481,0,1512390
-3190,'3190','James Hill School',43.50258,-79.66162,0,1507678
+3190,'3190','James Hill School',43.50256,-79.66163,0,1507678
 3191,'3191','Kingsway Dr + Chalfield Dr',43.50080,-79.66170,0,56321
 3193,'3193','3rd Line + Salvator Blvd',43.40650,-79.70086,0,53557
 3197,'3197','Bristol Cir + 2120 Bristol Cir',43.51330,-79.67100,0,48718
@@ -968,8 +968,8 @@
 3257,'3257','Kingsway Dr + Prince John Cir (1st Stop)',43.50450,-79.65930,0,1507609
 3258,'3258','Kingsway Dr + Sir David Dr',43.50420,-79.65940,0,53623
 3259,'3259','Kingsway Dr + Clearview Dr',43.49920,-79.66160,0,54584
-3261,'3261','Kingsway Dr + Guilford Cr',43.49649,-79.66309,0,48877
-3262,'3262','St Luke''s School',43.49763,-79.66213,0,56507
+3261,'3261','Kingsway Dr + Guilford Cr',43.49655,-79.66309,0,48877
+3262,'3262','St Luke''s School',43.49737,-79.66232,0,56507
 3265,'3265','3rd Line + Rebecca St',43.41040,-79.70590,0,1509505
 3266,'3266','Colonel William Pkwy + Stalybridge Dr',43.42770,-79.78190,0,49657
 3269,'3269','Bronte Rd + Upper Middle Rd W',43.42240,-79.75830,0,49743
@@ -1021,7 +1021,7 @@
 3337,'3337','Glenashton Dr + Central Pk Dr',43.47690,-79.72310,0,51765
 3342,'3342','Bristol Cir + S Of Brighton Rd',43.51580,-79.67570,0,1507425
 3343,'3343','Bronte Rd @ Woodlands Op Ctr',43.41550,-79.74850,0,50707
-3344,'3344','Kerr St + Speers Rd',43.44660,-79.68650,0,51508
+3344,'3344','Kerr St + Speers Rd',43.44658,-79.68652,0,51508
 3345,'3345','River Oaks Blvd W + Munn''s Ave',43.46434,-79.72315,0,53556
 3346,'3346','River Oaks Blvd W + Munn''s Ave',43.46450,-79.72280,0,1507457
 3348,'3348','River Oaks Blvd E + Oakmead Blvd',43.47320,-79.71300,0,49587
@@ -1118,26 +1118,26 @@
 3453,'3453','Laird Rd @ Winston Churchill Blvd',43.52521,-79.68545,0,1514407
 3454,'3454','Trafalgar Rd + Threshing Mills Blvd',43.49235,-79.72542,0,1514434
 3455,'3455','Winston Pk Dr + Bristol Cr',43.50900,-79.67060,0,1514430
-3458,'3458','Reynolds St + Palmer Ave',43.45013,-79.66911,0,1514438
-3459,'3459','Reynolds St + Church St',43.44885,-79.66686,0,1515111
-3460,'3460','Church St + Dunn St (WB)',43.44709,-79.66815,0,1515112
-3461,'3461','Navy St + Lakeshore Rd E',43.44413,-79.67016,0,1515113
-3462,'3462','Lakeshore Rd W + Chisholm St',43.44154,-79.67284,0,1515114
-3463,'3463','Lakeshore Rd W + Kerr St (WB)',43.43990,-79.67461,0,1515115
-3464,'3464','Lakeshore Rd W + Brock St (WB)',43.43822,-79.67642,0,1515116
+3458,'3458','Reynolds St + Palmer Ave',43.45014,-79.66911,0,1514438
+3459,'3459','Reynolds St + Church St',43.44872,-79.66665,0,1515111
+3460,'3460','Church St + Dunn St (WB)',43.44717,-79.66819,0,1515112
+3461,'3461','Navy St + Lakeshore Rd E',43.44411,-79.67019,0,1515113
+3462,'3462','Lakeshore Rd W + Chisholm St',43.44156,-79.67286,0,1515114
+3463,'3463','Lakeshore Rd W + Kerr St (WB)',43.43994,-79.67461,0,1515115
+3464,'3464','Lakeshore Rd W + Brock St (WB)',43.43828,-79.67636,0,1515116
 3465,'3465','Bronte Rd S Of Saw Whet Blvd',43.41803,-79.75200,0,1515117
-3466,'3466','Lakeshore Rd W + Dorval Dr',43.43557,-79.67925,0,1515118
+3466,'3466','Lakeshore Rd W + Dorval Dr',43.43561,-79.67919,0,1515118
 3467,'3467','Dorval Dr @ St Thomas Aquanis CSS',43.43605,-79.68038,0,1515119
-3468,'3468','Lakeshore Rd W + Maurice Dr (EB)',43.43653,-79.67792,0,1515120
-3469,'3469','Lakeshore Rd W + Brock St (EB)',43.43832,-79.67603,0,1515142
-3470,'3470','Lakeshore Rd W + Kerr St (EB)',43.43963,-79.67455,0,1515143
-3471,'3471','Lakeshore Rd W + Forsythe St',43.44209,-79.67197,0,1515144
-3472,'3472','Lakeshore Rd W + Maurice Dr (WB)',43.43681,-79.67793,0,1515145
-3473,'3473','Eternity Way + Lane 166',43.49678,-79.74300,0,1515146
+3468,'3468','Lakeshore Rd W + Maurice Dr (EB)',43.43658,-79.67792,0,1515120
+3469,'3469','Lakeshore Rd W + Brock St (EB)',43.43831,-79.67611,0,1515142
+3470,'3470','Lakeshore Rd W + Kerr St (EB)',43.43964,-79.67461,0,1515143
+3471,'3471','Lakeshore Rd W + Forsythe St',43.44211,-79.67200,0,1515144
+3472,'3472','Lakeshore Rd W + Maurice Dr (WB)',43.43683,-79.67793,0,1515145
+3473,'3473','Eternity Way + Lane 166',43.49686,-79.74297,0,1515146
 3474,'3474','Settlers Rd E + Post Rd',43.49385,-79.74212,0,1515147
 3475,'3475','Post Rd + Marvin Ave',43.48989,-79.73733,0,1515148
-3476,'3476','Threshing Mill Blvd E Of Ballmer Trl',43.48648,-79.73500,0,1515149
-3477,'3477','N Pk Blvd W Of 6th Line',43.48341,-79.73700,0,1515150
+3476,'3476','Threshing Mill Blvd E Of Ballmer Trl',43.48653,-79.73494,0,1515149
+3477,'3477','N Pk Blvd W Of 6th Line',43.48340,-79.73672,0,1515150
 3478,'3478','N Pk Blvd + Preserve Dr NE',43.47915,-79.74065,0,1515151
 3479,'3479','N Pk Blvd + George Savage Ave NE',43.47438,-79.74688,0,1515173
 3480,'3480','Trailside Dr + Emily Cline Pk',43.47067,-79.74805,0,1515174
@@ -1145,7 +1145,7 @@
 3483,'3483','N Pk Blvd + Preserve Dr SW',43.47896,-79.74075,0,1515176
 3484,'3484','North Pk Blvd + 6th Line SW',43.48399,-79.73588,0,1515177
 3485,'3485','Threshing Mill Blvd + Post Rd SW',43.48740,-79.73410,0,1515178
-3486,'3486','Post Rd + Marvin Ave NW',43.48981,-79.73710,0,1515179
+3486,'3486','Post Rd + Marvin Ave NW',43.48984,-79.73705,0,1515179
 3487,'3487','Post Rd + Settlers Rd SE',43.49366,-79.74208,0,1515180
 3488,'3488','Eternity Way + Stork St SE',43.49680,-79.74279,0,1515181
 3489,'3489','King''s Collegiate',43.47987,-79.76168,0,1515182
