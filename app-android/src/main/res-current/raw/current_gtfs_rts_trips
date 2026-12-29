@@ -6,8 +6,8 @@
 400,0,'W: Bronte GO',4
 500,0,'Dundas/407 Carpool',5
 501,0,'Winston Churchill & Dundas',5
-600,0,'Bronte GO',6
-601,0,'Winst.Churchill/Dundas',6
+600,0,'BRONTE GO',6
+601,0,'LAIRD & RIDGEWAY',6
 1001,0,'Bronte GO',10
 1000,0,'Oakville GO',10
 1101,0,'Clarkson GO',11
@@ -34,6 +34,8 @@
 3400,0,'Pine Glen',34
 3701,0,'Eight Line',37
 3700,0,'Neyagawa',37
+5401,0,'EAST',54
+5501,0,'WEST',55
 7100,0,'Oakville Pl',71
 7101,0,'White Oaks SS',71
 8001,0,'8th Line & Falgarwood/Oakville GO',80
